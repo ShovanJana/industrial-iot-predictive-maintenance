@@ -1,0 +1,16 @@
+fastapi==0.138.1
+joblib==1.5.3
+mlflow==3.14.0
+mlflow_skinny==3.14.0
+mlflow_tracing==3.14.0
+numpy==2.5.0
+paho_mqtt==2.1.0
+pandas==3.0.3
+psycopg2==2.9.11
+psycopg2_binary==2.9.11
+pydantic==2.13.4
+Requests==2.34.2
+scikit_learn==1.9.0
+scikit_optimize==0.10.2
+SQLAlchemy==2.0.51
+xgboost==3.3.0

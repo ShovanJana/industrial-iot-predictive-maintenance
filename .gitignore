@@ -1,0 +1,20 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+mlflow.db
+mlruns/
+
+ml/models/
+ml/artifacts/
+ml/data/
+ml/results/
+data/
+ml/data processing.ipynb
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
